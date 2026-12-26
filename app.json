@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "Guia de Hogwarts",
+    "slug": "react-native-hogwarts-guide",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.godoy94.hogwartsguide"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0E0B1A",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.godoy94.hogwartsguide"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "scheme": "hogwartsguide",
+    "experiments": {
+      "typedRoutes": false
+    }
+  }
+}
